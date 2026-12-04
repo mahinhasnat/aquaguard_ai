@@ -1,0 +1,24 @@
+{
+  "backend": "XGBoost",
+  "data_source": "SYNTHETIC_DEMO",
+  "1d": {
+    "final_mode": "delta",
+    "coverage_80": 0.8053016453382084,
+    "interval_offsets": [
+      -0.06601150577515247,
+      0.06730710487961784
+    ],
+    "n_test": 4376,
+    "n_test_flood_days": 172
+  },
+  "2d": {
+    "final_mode": "delta",
+    "coverage_80": 0.7977605118829981,
+    "interval_offsets": [
+      -0.10501893442869167,
+      0.10483173862695704
+    ],
+    "n_test": 4376,
+    "n_test_flood_days": 172
+  }
+}

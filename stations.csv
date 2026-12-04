@@ -1,0 +1,5 @@
+station_id,name,river,region,catchment,lat,lon,danger_level,data_source
+DEMO_NE,Demo NE Station,Surma-Kushiyara (demo),North-East,C_NE,24.9,91.87,11.66,SYNTHETIC_DEMO
+DEMO_N,Demo North Station,Brahmaputra-Jamuna (demo),North,C_N,25.4,89.7,10.58,SYNTHETIC_DEMO
+DEMO_NW,Demo North-West Station,Teesta (demo),North-West,C_NW,25.8,89.0,11.37,SYNTHETIC_DEMO
+DEMO_C,Demo Central Station,Ganges-Padma (demo),Central,C_C,23.9,89.4,7.93,SYNTHETIC_DEMO
