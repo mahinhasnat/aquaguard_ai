@@ -31,6 +31,6 @@ cd .. && streamlit run app.py    # dashboard (works offline)
 `data/` datasets, predictions, result tables · `models/` xgb_1d/2d.joblib · `figures/` plots ·
 `src/` pipeline scripts (replace notebooks; paste into Colab cells if you prefer) · `report/` report template · `app.py` dashboard.
 
-## Rules to remember (judges will ask)
+## Rules to remember (Anyone will ask)
 No random split · lags/targets per station · risk score ≠ probability · SHAP ≠ causation ·
 "Early Warning" is demo only · report Persistence comparison and failures honestly.
