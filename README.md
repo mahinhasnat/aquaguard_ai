@@ -2,7 +2,10 @@
 
 Daily river water-level forecasting (+1 / +2 day) and flood-risk classes for selected Bangladesh stations.
 Persistence baseline → Random Forest → XGBoost, 80% prediction interval, SHAP, Streamlit dashboard.
-
+-----
+# Final Dashboard
+aquaguardai-nric.streamlit.app
+-----
 ## ⚠️ Read first — data status
 This folder ships with **SYNTHETIC DEMO DATA** (`src/generate_demo_data.py`) so the full pipeline runs end-to-end.
 Station IDs, danger levels and every result in `data/` and `figures/` are **demo values, not real**.
