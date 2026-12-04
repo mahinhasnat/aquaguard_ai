@@ -3,7 +3,8 @@ import json, pandas as pd, plotly.graph_objects as go, streamlit as st
 from pathlib import Path
 
 R = Path(__file__).parent
-D, F = R / "data", R / "figures"
+D = R / "data" if (R / "data").exists() else R
+F = R / "figures" if (R / "figures").exists() else R
 RISK_COL = {"Normal": "#2e9e4f", "Watch": "#e6c200", "Flood": "#f08a00", "Severe": "#d62828"}
 
 st.set_page_config(page_title="AquaGuard AI", layout="wide", page_icon="🌊")
